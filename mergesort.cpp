@@ -1,9 +1,10 @@
 #include<iostream>
 #include<vector>
+#include<chrono>
 using namespace std;
 
 void merge(vector<int>&a,int low,int mid , int heigh){
-      int i=low,j=mid+1,k=1;
+      int i=low,j=mid+1;
       vector<int>c;
       while (i<=mid&&j<=heigh)
       {
@@ -41,6 +42,7 @@ void mergsort(vector<int>&arr,int low,int heigh){
 }
 
 int main(){
+    auto start=chrono::high_resolution_clock::now();
     vector<int> arr = {38, 27, 43, 3, 9, 82, 10};
 
     cout << "Original Array: ";
@@ -56,6 +58,8 @@ int main(){
         cout << x << " ";
 
     cout << endl;
-
+    auto end=chrono::high_resolution_clock::now();
+    auto duration = chrono::duration_cast<chrono::microseconds>(end - start);
+    cout<<"time it took in microseconds : "<<duration.count();
     return 0;
 }
