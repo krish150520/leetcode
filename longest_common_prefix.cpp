@@ -1,6 +1,7 @@
 #include<string>
 #include<iostream>
 #include<vector>
+
 using namespace std;
 
 
@@ -8,16 +9,26 @@ using namespace std;
 class Solution {
 public:
     string longestCommonPrefix(vector<string>& strs) {
-        int arr[26]={0};
-        int 
-        for(string c:strs){
-          if (c)
+      string temp;
+      
+      for (int k=0;k<strs.size();k++)
+      {
+       for(int i=0;i<strs[k].size();i++){
+          int j=0;
+
+          string word1=strs[k];
+          string word2=strs[k+1];
+          if (word1[i]==word2[j])
           {
-            /* code */
+            temp[i]+=word1[i];
+            j++;
           }
           
-        }
-    return "test";
+
+       }
+      }
+      
+    return temp;
     }
 };
 

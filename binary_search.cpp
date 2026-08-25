@@ -1,80 +1,45 @@
 #include <iostream>
-#include <vector>
-#include <algorithm>
 #include <chrono>
 
 using namespace std;
+using namespace chrono;
 
-int main() {
+int main()
+{
+    int arr[] = {10, 20, 30, 40, 50};
+    int n = 5;
 
-    vector<int> arr = {10, 15, 20, 25, 25, 25, 30, 40, 50};
+    int target = 30;
 
-    int target = 25;
+    int left = 0;
+    int right = n - 1;
 
-    auto start = chrono::high_resolution_clock::now();
+    auto start = high_resolution_clock::now();
 
-    int low = 0;
-    int high = arr.size() - 1;
-    int found = -1;
+    while (left <= right)
+    {
+        int mid = (left + right) / 2;
 
-    while (low <= high) {
-
-        int mid = low + (high - low) / 2;
-
-        if (arr[mid] == target) {
-            found = mid;
+        if (arr[mid] == target)
+        {
+            cout << "Element found at index: " << mid << endl;
             break;
         }
-        else if (arr[mid] < target) {
-            low = mid + 1;
+        else if (arr[mid] < target)
+        {
+            left = mid + 1;
         }
-        else {
-            high = mid - 1;
-        }
-    }
-
-    vector<int> index;
-
-    if (found != -1) {
-
-        int i = found;
-
-        while (i >= 0 && arr[i] == target)
-            i--;
-
-        i++;
-
-        while (i < arr.size() && arr[i] == target) {
-            index.push_back(i);
-            i++;
+        else
+        {
+            right = mid - 1;
         }
     }
 
-    auto end = chrono::high_resolution_clock::now();
+    auto end = high_resolution_clock::now();
 
-    if (!index.empty()) {
+    auto time = duration_cast<microseconds>(end - start);
 
-        cout << "Element " << target
-             << " found " << index.size()
-             << " times.\n";
-
-        cout << "Indexes: ";
-
-        for (int x : index)
-            cout << x << " ";
-
-        cout << endl;
-    }
-    else {
-        cout << "Element not found.\n";
-    }
-
-    auto duration =
-        chrono::duration_cast<chrono::microseconds>(end - start);
-
-    cout << "Time taken: "
-         << duration.count()
-         << " microseconds\n";
+    cout << "Time taken: " << time.count() << " microseconds";
 
     return 0;
 }
