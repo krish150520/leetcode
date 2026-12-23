@@ -1,10 +1,12 @@
 #include <iostream>
+#include <vector>
 #include <cstdlib>
 #include <ctime>
+#include <chrono>
 
 using namespace std;
 
-int partition(int arr[], int low, int high) {
+int partition(vector<int>& arr, int low, int high) {
 
     int randomIndex = low + rand() % (high - low + 1);
 
@@ -27,7 +29,7 @@ int partition(int arr[], int low, int high) {
     return i + 1;
 }
 
-void quickSort(int arr[], int low, int high) {
+void quickSort(vector<int>& arr, int low, int high) {
 
     if (low < high) {
 
@@ -39,7 +41,8 @@ void quickSort(int arr[], int low, int high) {
 }
 
 int main() {
-
+     // Start timer
+    auto start = chrono::high_resolution_clock::now();
     srand(time(0));
 
     int n;
@@ -47,7 +50,7 @@ int main() {
     cout << "Enter number of elements: ";
     cin >> n;
 
-    int arr[5];
+    vector<int> arr(n);
 
     cout << "Enter elements: ";
 
@@ -55,13 +58,27 @@ int main() {
         cin >> arr[i];
     }
 
+   
+
     quickSort(arr, 0, n - 1);
+
+    // End timer
+    auto end = chrono::high_resolution_clock::now();
+
 
     cout << "Sorted array: ";
 
     for (int i = 0; i < n; i++) {
         cout << arr[i] << " ";
     }
+
+    cout << endl;
+    
+    auto duration =
+        chrono::duration_cast<chrono::microseconds>(end - start);
+        
+    cout << "Time it took in microseconds: "
+         << duration.count();
 
     return 0;
 }

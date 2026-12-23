@@ -1,54 +1,74 @@
-#include<iostream>
-#include<string>
-#include<vector>
+#include <iostream>
+#include <vector>
+#include <chrono>
 using namespace std;
 
+void heapify(vector<int>& arr, int n, int i) {
 
-void heapify(vector<int>arr,int n,int i){
-    int largest=i;
-    int left=2*i+1;
-    int right=2*i+2;
-    int temp;
+    int largest = i;
 
-    if(left<n&&arr[left]>arr[largest])
-      largest=left;
-    if(right <n&&arr[right]>arr[largest])  
-    largest=right;
-    if(largest!=i){
-        temp=arr[i];
-        arr[i]=arr[largest];
-        arr[largest]=temp;
+    int left = 2 * i + 1;
+    int right = 2 * i + 2;
 
-        heapify(arr,n,largest);
+    if (left < n && arr[left] > arr[largest]) {
+        largest = left;
+    }
+
+    if (right < n && arr[right] > arr[largest]) {
+        largest = right;
+    }
+
+    if (largest != i) {
+
+        swap(arr[i], arr[largest]);
+
+        heapify(arr, n, largest);
     }
 }
 
-void heapsort(vector<int>arr,int n){
-    int i ,temp;
+void heapSort(vector<int>& arr) {
 
-    for(i=n/2-1;i<=0;i--){
-        temp=arr[0];
-        arr[0]=arr[i];
-        arr[i]=temp;
+    int n = arr.size();
 
+    // Build Max Heap
+    for (int i = n / 2 - 1; i >= 0; i--) {
+        heapify(arr, n, i);
     }
-    heapify(arr,i,0);
+
+    // Extract elements
+    for (int i = n - 1; i > 0; i--) {
+
+        swap(arr[0], arr[i]);
+
+        heapify(arr, i, 0);
+    }
 }
 
-int main(){
-    int n;
-    cout<<"enter the no of  element of array:"<<endl;
-    cin>>n;
-    vector<int>arr;
-    for(int i=0;i<n;i++){
-        int el;
-        cin>>el;
-    arr.push_back(el);}
-     heapsort(arr,n);
+int main() {
 
-    for (int i = 0; i < n; i++)
-    {
-          cout<<arr[i];    }
-     
+    auto start = chrono::high_resolution_clock::now();
 
+    vector<int> arr = {12, 11, 13, 5, 6, 7};
+
+    
+
+    heapSort(arr);
+
+    cout << "Sorted Array: ";
+
+    for (int x : arr)
+        cout << x << " ";
+
+    cout << endl;
+
+    auto end = chrono::high_resolution_clock::now();
+
+    auto duration =
+        chrono::duration_cast<chrono::microseconds>(end - start);
+
+    cout << endl;
+    cout << "Time it took in microseconds: "
+         << duration.count();
+
+    return 0;
 }

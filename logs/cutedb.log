@@ -1,0 +1,88 @@
+2026-10-21 00:46:58.213 [main] INFO  com.cutedb.app.ApplicationBootstrap - Initializing CuteDB...
+2026-10-21 00:46:58.214 [main] INFO  com.cutedb.app.ApplicationBootstrap - Configuration: CuteDBConfig{dataRoot=C:\Users\Krish\CuteDBData, pageSize=8192, bufferPool=256}
+2026-10-21 00:46:58.430 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - Initialized RowStoreEngine at C:\Users\Krish\CuteDBData\tables
+2026-10-21 00:46:58.430 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - Initialized DocumentStoreEngine at C:\Users\Krish\CuteDBData\collections
+2026-10-21 00:46:58.438 [main] INFO  com.cutedb.plugin.PluginManager - Discovering CuteDB storage engine plugins via ServiceLoader...
+2026-10-21 00:46:58.443 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - Initialized RowStoreEngine at C:\Users\Krish\CuteDBData\tables
+2026-10-21 00:46:58.443 [main] INFO  com.cutedb.storage.registry.StorageEngineRegistry - Registered storage engine 'ROWSTORE' (RowStore Relational Storage Engine)
+2026-10-21 00:46:58.445 [main] INFO  com.cutedb.plugin.PluginManager - Successfully loaded and activated plugin 'RowStore Relational Storage Engine' [ROWSTORE]
+2026-10-21 00:46:58.445 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - Initialized DocumentStoreEngine at C:\Users\Krish\CuteDBData\collections
+2026-10-21 00:46:58.445 [main] INFO  com.cutedb.storage.registry.StorageEngineRegistry - Registered storage engine 'DOCUMENTSTORE' (DocumentStore Document Storage Engine)
+2026-10-21 00:46:58.445 [main] INFO  com.cutedb.plugin.PluginManager - Successfully loaded and activated plugin 'DocumentStore Document Storage Engine' [DOCUMENTSTORE]
+2026-10-21 00:46:58.445 [main] INFO  com.cutedb.app.ApplicationBootstrap - CuteDB initialized successfully. Data root: C:\Users\Krish\CuteDBData
+2026-10-21 00:46:58.520 [main] INFO  com.cutedb.database.DatabaseManager - Opened database 'coso_db'
+2026-10-21 00:48:39.026 [main] INFO  com.cutedb.app.ApplicationBootstrap - Initializing CuteDB...
+2026-10-21 00:48:39.032 [main] INFO  com.cutedb.app.ApplicationBootstrap - Configuration: CuteDBConfig{dataRoot=C:\Users\Krish\CuteDBData, pageSize=8192, bufferPool=256}
+2026-10-21 00:48:39.138 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - Initialized RowStoreEngine at C:\Users\Krish\CuteDBData\tables
+2026-10-21 00:48:39.138 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - Initialized DocumentStoreEngine at C:\Users\Krish\CuteDBData\collections
+2026-10-21 00:48:39.138 [main] INFO  com.cutedb.plugin.PluginManager - Discovering CuteDB storage engine plugins via ServiceLoader...
+2026-10-21 00:48:39.144 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - Initialized RowStoreEngine at C:\Users\Krish\CuteDBData\tables
+2026-10-21 00:48:39.144 [main] INFO  com.cutedb.storage.registry.StorageEngineRegistry - Registered storage engine 'ROWSTORE' (RowStore Relational Storage Engine)
+2026-10-21 00:48:39.146 [main] INFO  com.cutedb.plugin.PluginManager - Successfully loaded and activated plugin 'RowStore Relational Storage Engine' [ROWSTORE]
+2026-10-21 00:48:39.146 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - Initialized DocumentStoreEngine at C:\Users\Krish\CuteDBData\collections
+2026-10-21 00:48:39.146 [main] INFO  com.cutedb.storage.registry.StorageEngineRegistry - Registered storage engine 'DOCUMENTSTORE' (DocumentStore Document Storage Engine)
+2026-10-21 00:48:39.146 [main] INFO  com.cutedb.plugin.PluginManager - Successfully loaded and activated plugin 'DocumentStore Document Storage Engine' [DOCUMENTSTORE]
+2026-10-21 00:48:39.146 [main] INFO  com.cutedb.app.ApplicationBootstrap - CuteDB initialized successfully. Data root: C:\Users\Krish\CuteDBData
+2026-10-21 00:48:39.218 [main] INFO  com.cutedb.database.DatabaseManager - Opened database 'coso_db'
+2026-10-21 00:48:39.230 [main] INFO  com.cutedb.database.DatabaseManager - Closed database 'coso_db'
+2026-10-21 00:48:39.242 [main] INFO  com.cutedb.database.DatabaseManager - Opened database 'coso_db'
+2026-10-21 00:48:39.259 [main] INFO  com.cutedb.app.ApplicationBootstrap - Shutting down CuteDB...
+2026-10-21 00:48:39.261 [main] INFO  com.cutedb.database.DatabaseManager - Closed database 'coso_db'
+2026-10-21 00:48:39.263 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - RowStoreEngine shutdown complete
+2026-10-21 00:48:39.264 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - DocumentStoreEngine shutdown complete
+2026-10-21 00:48:39.264 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - RowStoreEngine shutdown complete
+2026-10-21 00:48:39.264 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - DocumentStoreEngine shutdown complete
+2026-10-21 00:48:39.264 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - RowStoreEngine shutdown complete
+2026-10-21 00:48:39.264 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - DocumentStoreEngine shutdown complete
+2026-10-21 00:48:39.264 [main] INFO  com.cutedb.plugin.PluginManager - All plugins shut down
+2026-10-21 00:48:39.264 [main] INFO  com.cutedb.app.ApplicationBootstrap - CuteDB shut down successfully.
+2026-10-21 00:49:12.966 [main] INFO  com.cutedb.app.ApplicationBootstrap - Initializing CuteDB...
+2026-10-21 00:49:12.967 [main] INFO  com.cutedb.app.ApplicationBootstrap - Configuration: CuteDBConfig{dataRoot=C:\Users\Krish\CuteDBData, pageSize=8192, bufferPool=256}
+2026-10-21 00:49:13.066 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - Initialized RowStoreEngine at C:\Users\Krish\CuteDBData\tables
+2026-10-21 00:49:13.066 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - Initialized DocumentStoreEngine at C:\Users\Krish\CuteDBData\collections
+2026-10-21 00:49:13.070 [main] INFO  com.cutedb.plugin.PluginManager - Discovering CuteDB storage engine plugins via ServiceLoader...
+2026-10-21 00:49:13.071 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - Initialized RowStoreEngine at C:\Users\Krish\CuteDBData\tables
+2026-10-21 00:49:13.072 [main] INFO  com.cutedb.storage.registry.StorageEngineRegistry - Registered storage engine 'ROWSTORE' (RowStore Relational Storage Engine)
+2026-10-21 00:49:13.072 [main] INFO  com.cutedb.plugin.PluginManager - Successfully loaded and activated plugin 'RowStore Relational Storage Engine' [ROWSTORE]
+2026-10-21 00:49:13.073 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - Initialized DocumentStoreEngine at C:\Users\Krish\CuteDBData\collections
+2026-10-21 00:49:13.073 [main] INFO  com.cutedb.storage.registry.StorageEngineRegistry - Registered storage engine 'DOCUMENTSTORE' (DocumentStore Document Storage Engine)
+2026-10-21 00:49:13.073 [main] INFO  com.cutedb.plugin.PluginManager - Successfully loaded and activated plugin 'DocumentStore Document Storage Engine' [DOCUMENTSTORE]
+2026-10-21 00:49:13.073 [main] INFO  com.cutedb.app.ApplicationBootstrap - CuteDB initialized successfully. Data root: C:\Users\Krish\CuteDBData
+2026-10-21 00:49:13.145 [main] INFO  com.cutedb.database.DatabaseManager - Opened database 'coso_db'
+2026-10-21 00:49:13.160 [main] INFO  com.cutedb.database.DatabaseManager - Closed database 'coso_db'
+2026-10-21 00:49:13.170 [main] INFO  com.cutedb.database.DatabaseManager - Opened database 'coso_db'
+2026-10-21 00:49:13.188 [main] INFO  com.cutedb.app.ApplicationBootstrap - Shutting down CuteDB...
+2026-10-21 00:49:13.191 [main] INFO  com.cutedb.database.DatabaseManager - Closed database 'coso_db'
+2026-10-21 00:49:13.194 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - RowStoreEngine shutdown complete
+2026-10-21 00:49:13.194 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - DocumentStoreEngine shutdown complete
+2026-10-21 00:49:13.194 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - RowStoreEngine shutdown complete
+2026-10-21 00:49:13.194 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - DocumentStoreEngine shutdown complete
+2026-10-21 00:49:13.194 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - RowStoreEngine shutdown complete
+2026-10-21 00:49:13.195 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - DocumentStoreEngine shutdown complete
+2026-10-21 00:49:13.195 [main] INFO  com.cutedb.plugin.PluginManager - All plugins shut down
+2026-10-21 00:49:13.195 [main] INFO  com.cutedb.app.ApplicationBootstrap - CuteDB shut down successfully.
+2026-10-21 00:49:58.047 [main] INFO  com.cutedb.app.ApplicationBootstrap - Initializing CuteDB...
+2026-10-21 00:49:58.048 [main] INFO  com.cutedb.app.ApplicationBootstrap - Configuration: CuteDBConfig{dataRoot=C:\Users\Krish\CuteDBData, pageSize=8192, bufferPool=256}
+2026-10-21 00:49:58.152 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - Initialized RowStoreEngine at C:\Users\Krish\CuteDBData\tables
+2026-10-21 00:49:58.152 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - Initialized DocumentStoreEngine at C:\Users\Krish\CuteDBData\collections
+2026-10-21 00:49:58.156 [main] INFO  com.cutedb.plugin.PluginManager - Discovering CuteDB storage engine plugins via ServiceLoader...
+2026-10-21 00:49:58.157 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - Initialized RowStoreEngine at C:\Users\Krish\CuteDBData\tables
+2026-10-21 00:49:58.158 [main] INFO  com.cutedb.storage.registry.StorageEngineRegistry - Registered storage engine 'ROWSTORE' (RowStore Relational Storage Engine)
+2026-10-21 00:49:58.158 [main] INFO  com.cutedb.plugin.PluginManager - Successfully loaded and activated plugin 'RowStore Relational Storage Engine' [ROWSTORE]
+2026-10-21 00:49:58.159 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - Initialized DocumentStoreEngine at C:\Users\Krish\CuteDBData\collections
+2026-10-21 00:49:58.159 [main] INFO  com.cutedb.storage.registry.StorageEngineRegistry - Registered storage engine 'DOCUMENTSTORE' (DocumentStore Document Storage Engine)
+2026-10-21 00:49:58.159 [main] INFO  com.cutedb.plugin.PluginManager - Successfully loaded and activated plugin 'DocumentStore Document Storage Engine' [DOCUMENTSTORE]
+2026-10-21 00:49:58.159 [main] INFO  com.cutedb.app.ApplicationBootstrap - CuteDB initialized successfully. Data root: C:\Users\Krish\CuteDBData
+2026-10-21 00:49:58.228 [main] INFO  com.cutedb.database.DatabaseManager - Opened database 'coso_db'
+2026-10-21 00:49:58.244 [main] INFO  com.cutedb.database.DatabaseManager - Closed database 'coso_db'
+2026-10-21 00:49:58.255 [main] INFO  com.cutedb.database.DatabaseManager - Opened database 'coso_db'
+2026-10-21 00:49:58.272 [main] INFO  com.cutedb.app.ApplicationBootstrap - Shutting down CuteDB...
+2026-10-21 00:49:58.275 [main] INFO  com.cutedb.database.DatabaseManager - Closed database 'coso_db'
+2026-10-21 00:49:58.278 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - RowStoreEngine shutdown complete
+2026-10-21 00:49:58.278 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - DocumentStoreEngine shutdown complete
+2026-10-21 00:49:58.278 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - RowStoreEngine shutdown complete
+2026-10-21 00:49:58.278 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - DocumentStoreEngine shutdown complete
+2026-10-21 00:49:58.279 [main] INFO  com.cutedb.storage.rowstore.RowStoreEngine - RowStoreEngine shutdown complete
+2026-10-21 00:49:58.279 [main] INFO  c.cutedb.storage.documentstore.DocumentStoreEngine - DocumentStoreEngine shutdown complete
+2026-10-21 00:49:58.279 [main] INFO  com.cutedb.plugin.PluginManager - All plugins shut down
+2026-10-21 00:49:58.279 [main] INFO  com.cutedb.app.ApplicationBootstrap - CuteDB shut down successfully.

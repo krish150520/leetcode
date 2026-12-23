@@ -9,26 +9,15 @@ using namespace std;
 class Solution {
 public:
     string longestCommonPrefix(vector<string>& strs) {
-      string temp;
-      
-      for (int k=0;k<strs.size();k++)
-      {
-       for(int i=0;i<strs[k].size();i++){
-          int j=0;
+     string s1=strs[0];
+     int n=strs.size();
+     string s2=strs[n-1];
+     if(s1!=s2||n<1){
+      return " ";
 
-          string word1=strs[k];
-          string word2=strs[k+1];
-          if (word1[i]==word2[j])
-          {
-            temp[i]+=word1[i];
-            j++;
-          }
-          
+     }
 
-       }
-      }
-      
-    return temp;
+    
     }
 };
 

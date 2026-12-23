@@ -2,10 +2,15 @@
 #include <string>
 #include <vector>
 #include <algorithm>
+#include <chrono>
 
 using namespace std;
 
 int main() {
+
+    
+    
+    auto start = chrono::high_resolution_clock::now();
 
     string s1, s2;
 
@@ -20,7 +25,7 @@ int main() {
 
     vector<vector<int>> tab(m + 1, vector<int>(n + 1, 0));
 
-    
+    // Build LCS table
     for (int i = 0; i < m; i++) {
         for (int j = 0; j < n; j++) {
 
@@ -36,7 +41,7 @@ int main() {
 
     cout << "LCS length: " << tab[m][n] << endl;
 
-    
+    // Construct LCS
     string lcs;
 
     int i = m;
@@ -58,10 +63,19 @@ int main() {
         }
     }
 
-    
     reverse(lcs.begin(), lcs.end());
 
     cout << "LCS: " << lcs << endl;
+
+    // Stop timer
+    auto end = chrono::high_resolution_clock::now();
+
+    auto duration =
+        chrono::duration_cast<chrono::microseconds>(end - start);
+
+    cout << "Time taken: "
+         << duration.count()
+         << " microseconds" << endl;
 
     return 0;
 }

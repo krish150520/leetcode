@@ -1,30 +1,18 @@
 #include<iostream>
-#include<vector>
 #include<string>
+#include<vector>
+#include<chrono>
+#include<queue>
 using namespace std;
-void lcs(vector<string>&s){
-     string answer;
-     for(string x:s){
-        
-        
-     }
+using namespace chrono;
+
+void bfs(int start,vector<vector<int>>&graph){
+    int n =graph.size();
+    vector<bool>(n,false);
+    queue<int>q;
 }
 
+
 int main(){
-    string s1,s2;
-    cout<<"enter first string: "<<endl;
-    cin>>s1;
-    cout<<"enter second stirng: "<<endl;
-    cin>>s2;
-    string answer;
-    for(int i=0;i<s1.size();i++){
-        if (s1[i]==s2[i])
-        {
-           answer+=s1[i];
-        }else{
-            break;
-        }
-        
-    }
-    cout<<"answer is: "<<answer<<endl;
+    
 }

@@ -1,58 +1,79 @@
 #include <iostream>
+#include <vector>
+#include <chrono>
+
 using namespace std;
 
-int partition(int arr[], int low, int high) {
+int partition(vector<int>& arr, int l, int h)
+{
+    int pivot = arr[l];
 
-    int pivot = arr[high];
+    int i = l + 1;
+    int j = h;
 
-    int i = low - 1;
-
-    for (int j = low; j < high; j++) {
-
-        if (arr[j] <= pivot) {
+    while (i <= j)
+    {
+        while (i <= h && arr[i] < pivot)
+        {
             i++;
+        }
+
+        while (j >= l && arr[j] > pivot)
+        {
+            j--;
+        }
+
+        if (i < j)
+        {
             swap(arr[i], arr[j]);
         }
     }
 
-    swap(arr[i + 1], arr[high]);
+    swap(arr[l], arr[j]);
 
-    return i + 1;  
+    return j;
 }
 
-void quickSort(int arr[], int low, int high) {
+void quicksort(vector<int>& arr, int l, int h)
+{
+    if (l < h)
+    {
+        int part = partition(arr, l, h);
 
-    if (low < high) {
-
-        int pi = partition(arr, low, high);
-
-        quickSort(arr, low, pi - 1);
-        quickSort(arr, pi + 1, high);
+        quicksort(arr, l, part - 1);
+        quicksort(arr, part + 1, h);
     }
 }
 
-int main() {
+int main()
+{
+    vector<int> arr = {5, 8, 2, 1, 9};
 
-    int n;
+    int low = 0;
+    int high = arr.size() - 1;
 
-    cout << "Enter number of elements: ";
-    cin >> n;
+    // Start timer
+    auto start = chrono::high_resolution_clock::now();
 
-    int arr[5];
+    quicksort(arr, low, high);
 
-    cout << "Enter elements: ";
+    // End timer
+    auto end = chrono::high_resolution_clock::now();
 
-    for (int i = 0; i < n; i++) {
-        cin >> arr[i];
-    }
+    auto duration =
+        chrono::duration_cast<chrono::microseconds>(end - start);
 
-    quickSort(arr, 0, n - 1);
+    cout << "Sorted Array: ";
 
-    cout << "Sorted array: ";
-
-    for (int i = 0; i < n; i++) {
+    for (int i = 0; i < arr.size(); i++)
+    {
         cout << arr[i] << " ";
     }
+
+    cout << endl;
+
+    cout << "Time it took in microseconds: "
+         << duration.count();
 
     return 0;
 }
